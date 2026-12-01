@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Negocio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f5f5;color:#222}
+header{background:#111;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;margin-left:20px}
+.logo{font-size:22px;font-weight:bold}
+.hero{background:#ff6b00;color:#fff;text-align:center;padding:70px 20px}
+.hero h1{font-size:48px;margin-bottom:10px}
+.hero p{font-size:18px;margin-bottom:20px}
+.btn{background:#111;color:#fff;padding:13px 25px;border-radius:30px;text-decoration:none;display:inline-block}
+section{padding:50px 5%;max-width:1100px;margin:auto}
+h2{text-align:center;margin-bottom:25px;font-size:30px}
+.servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;padding:25px;border-radius:15px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+.card h3{margin:10px 0}
+.precio{color:#ff6b00;font-weight:bold;font-size:20px;margin-top:10px}
+.nosotros{background:#fff;border-radius:15px;padding:30px;text-align:center}
+.contacto{text-align:center}
+.contacto input,.contacto textarea{width:100%;max-width:500px;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ccc;display:block;margin-left:auto;margin-right:auto}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px}
+@media(max-width:700px){.servicios{grid-template-columns:1fr}.hero h1{font-size:32px}header{flex-direction:column;gap:10px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">MI NEGOCIO 🛍️</div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero" id="inicio">
+  <h1>Bienvenido a Mi Negocio</h1>
+  <p>El mejor servicio, al mejor precio y cerca de ti.</p>
+  <a href="#contacto" class="btn">Contáctanos</a>
+</div>
+
+<section id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="servicios">
+    <div class="card">
+      <div style="font-size:40px">⭐</div>
+      <h3>Servicio 1</h3>
+      <p>Describe aquí tu primer servicio o producto.</p>
+      <div class="precio">$99</div>
+    </div>
+    <div class="card">
+      <div style="font-size:40px">🔥</div>
+      <h3>Servicio 2</h3>
+      <p>Describe aquí tu segundo servicio o producto.</p>
+      <div class="precio">$149</div>
+    </div>
+    <div class="card">
+      <div style="font-size:40px">💎</div>
+      <h3>Servicio 3</h3>
+      <p>Describe aquí tu tercer servicio o producto.</p>
+      <div class="precio">$199</div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <div class="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos un negocio local comprometido con la calidad y la atención al cliente. Llevamos años ayudando a nuestra comunidad con los mejores productos y servicios.</p>
+    <p style="margin-top:10px"><b>📍 Ubicación:</b> Tu calle, Nezahualcóyotl, Edo. Mex. <br><b>🕒 Horario:</b> Lunes a Sábado de 9am a 7pm</p>
+  </div>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>Contáctanos</h2>
+  <input type="text" placeholder="Tu nombre">
+  <input type="text" placeholder="Tu WhatsApp">
+  <textarea placeholder="¿Qué necesitas?"></textarea>
+  <br>
+  <a href="https://wa.me/5215500000000" class="btn">Enviar por WhatsApp 💬</a>
+</section>
+
+<footer>
+  © 2026 Mi Negocio - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
